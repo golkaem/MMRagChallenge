@@ -52,7 +52,9 @@ python -m pip install -r requirements.txt
 SKIP_BASELINE=1 ./run_all.sh   # без бейзлайна
 python submit.py runs/final_test.jsonl --check
 ```
-Файл для сдачи: `runs/final_test.jsonl`.
+Файл для сдачи будет лежать в `runs/final_test.jsonl`.
+
+Итоговый JSONL-файл с предсказаниями, отправленный на лидерборд: `final_test.jsonl`.
 
 ## Эксперименты на dev
 
